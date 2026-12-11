@@ -21,5 +21,5 @@ jobs:
         run: |
           mvn package
           docker build --tag ghcr.io/lennhnkl/petclinic:latest
-          docker login -u lennhnkl ghcr.io --password GITHUB_ACCESSTOKEN
-          docker push ghcr.io/lennhnkl/petclinic:latest
+          docker login -u lennhnkl ghcr.io --password $GITHUB_ACCESSTOKEN ghcr.io
+          docker push ghcr.io/lennhnkl/petclinic:latest 
